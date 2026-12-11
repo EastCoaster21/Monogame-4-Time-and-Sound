@@ -8,24 +8,38 @@ namespace Monogame_4_Time_and_Sound
     {
         private GraphicsDeviceManager _graphics;
         private SpriteBatch _spriteBatch;
+        Rectangle window;
+
+        Texture2D bomb;
+        Rectangle bombRec;
+        Texture2D pliers;
+
 
         public Game1()
         {
             _graphics = new GraphicsDeviceManager(this);
             Content.RootDirectory = "Content";
             IsMouseVisible = true;
+
         }
 
         protected override void Initialize()
         {
             // TODO: Add your initialization logic here
-
+            window = new Rectangle(0, 0, 800, 500);
+            _graphics.PreferredBackBufferWidth = window.Width;
+            _graphics.PreferredBackBufferHeight = window.Height;
+            this.Window.Title = "Bomb Panic!";
+            bombRec = new Rectangle (50, 50, 700, 400);
             base.Initialize();
         }
 
         protected override void LoadContent()
         {
             _spriteBatch = new SpriteBatch(GraphicsDevice);
+
+            bomb = Content.Load<Texture2D>("bomb");
+            pliers = Content.Load<Texture2D>("pliers");
 
             // TODO: use this.Content to load your game content here
         }
@@ -42,10 +56,13 @@ namespace Monogame_4_Time_and_Sound
 
         protected override void Draw(GameTime gameTime)
         {
-            GraphicsDevice.Clear(Color.CornflowerBlue);
+            GraphicsDevice.Clear(Color.White);
+            _spriteBatch.Begin();
 
-            // TODO: Add your drawing code here
+            _spriteBatch.Draw(bomb, bombRec, Color.White);
 
+
+            _spriteBatch.End();
             base.Draw(gameTime);
         }
     }
