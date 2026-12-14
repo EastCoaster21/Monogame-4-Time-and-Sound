@@ -49,7 +49,7 @@ namespace Monogame_4_Time_and_Sound
 
             bomb = Content.Load<Texture2D>("bomb");
             pliers = Content.Load<Texture2D>("pliers");
-            timeFont = Content.Load<SpriteFont>("timeFont");
+            timeFont = Content.Load<SpriteFont>("BombFont");
 
             // TODO: use this.Content to load your game content here
         }
