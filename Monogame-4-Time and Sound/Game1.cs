@@ -81,10 +81,10 @@ namespace Monogame_4_Time_and_Sound
                 }
             }
 
-            if (exploded && explodeInstance.State == SoundState.Stopped)
-            {
-                Exit();
-            }
+            //if (exploded && explodeInstance.State == SoundState.Stopped)
+            //{
+            //    Exit();
+            //}
 
             //seconds += (float)gameTime.ElapsedGameTime.TotalSeconds;
 
