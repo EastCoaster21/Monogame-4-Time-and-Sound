@@ -42,6 +42,19 @@
 /processorParam:Version=3.8.6.1
 /build:digitalFont.ttf
 
+#begin explosion.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255,0,255,255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/processorParam:Version=3.8.6.1
+/build:explosion.png
+
 #begin explosion.wav
 /importer:WavImporter
 /processor:SoundEffectProcessor
